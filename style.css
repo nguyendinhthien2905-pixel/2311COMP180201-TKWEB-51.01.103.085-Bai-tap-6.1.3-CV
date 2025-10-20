@@ -1,0 +1,151 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+    margin: 20px;
+}
+
+.khung-cv {
+    display: flex;
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.cot-trai {
+    width: 40%;
+    background-color: #2c3e50; 
+    color: #ecf0f1; 
+    padding: 30px;
+}
+
+.cot-trai h3 {
+    color: #fff;
+    border-bottom: 2px solid #3498db; 
+    padding-bottom: 8px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.2em;
+    text-transform: uppercase;
+}
+
+.cot-trai section {
+    margin-bottom: 30px;
+}
+
+.anh-dai-dien {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.anh-dai-dien img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #3498db;
+}
+
+.muc-thong-tin p {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.muc-thong-tin .bieu-tuong {
+    width: 25px; 
+    margin-right: 10px;
+    color: #3498db;
+    text-align: center;
+}
+
+.ky-nang p {
+    margin: 0 0 5px 0;
+}
+
+.thanh-tien-do {
+    background-color: #7f8c8d;
+    border-radius: 5px;
+    height: 10px;
+}
+
+.tien-do {
+    background-color: #3498db;
+    height: 100%;
+    border-radius: 5px;
+}
+
+.muc-so-thich ul, .muc-nguoi-tham-chieu p {
+    padding-left: 20px;
+}
+.muc-nguoi-tham-chieu p {
+    margin: 2px 0 2px 0;
+    padding-left: 0;
+}
+
+
+.cot-phai {
+    width: 60%;
+    padding: 40px;
+}
+
+.tieu-de-chinh {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #f0f2f5;
+}
+
+.tieu-de-chinh h1 {
+    margin: 0;
+    font-size: 2.8em;
+    color: #2c3e50;
+    text-transform: uppercase;
+}
+
+.tieu-de-chinh h2 {
+    margin: 5px 0 0 0;
+    font-size: 1.4em;
+    font-weight: 300;
+    color: #34495e;
+}
+
+.cot-phai section {
+    margin-bottom: 30px;
+}
+
+.cot-phai h2 {
+    font-size: 1.5em;
+    color: #2c3e50;
+    border-bottom: 2px solid #2c3e50;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.cong-viec {
+    margin-bottom: 20px;
+}
+
+.cong-viec h4 {
+    margin: 0 0 5px 0;
+    font-size: 1.1em;
+}
+
+.cong-viec .ngay-thang {
+    font-style: italic;
+    color: #7f8c8d;
+    margin-bottom: 10px;
+}
+
+.cong-viec ul {
+    padding-left: 20px;
+    margin-top: 0;
+}
+
+.cong-viec ul li {
+    margin-bottom: 5px;
+}
